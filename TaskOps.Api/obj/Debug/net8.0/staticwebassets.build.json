@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ZEgCtcyCVIWdTP9cJHm4jTqUGgkWaTpNMIXsdaSargQ=",
+  "Source": "TaskOps.Api",
+  "BasePath": "_content/TaskOps.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
